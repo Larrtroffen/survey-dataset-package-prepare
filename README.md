@@ -1,6 +1,6 @@
-# Survey Dataset Package Cleanup
+# Prepare Survey Dataset Package
 
-An agent skill for turning a pile of raw survey materials — platform exports, datamaps, original or draft questionnaires, old codebooks, partial datasets — into a complete, research-ready dataset package.
+An agent skill for preparing a complete, research-ready dataset package from a pile of raw survey materials — platform exports, datamaps, original or draft questionnaires, old codebooks, partial datasets.
 
 ## What it covers
 

@@ -1,9 +1,9 @@
 ---
-name: survey-dataset-package-cleanup
-description: "Turn a pile of raw survey files (exports, datamaps, questionnaires, drafts, codebooks) into a complete research-ready dataset package: individual-level data, aligned codebooks, formal Word/PDF questionnaires, Excel/CSV/SPSS/Stata/R exports, clean file metadata, and verified deliverables."
+name: survey-dataset-package-prepare
+description: "Prepare a complete research-ready dataset package from a pile of raw survey files (exports, datamaps, questionnaires, drafts, codebooks): individual-level data, aligned codebooks, formal Word/PDF questionnaires, Excel/CSV/SPSS/Stata/R exports, clean file metadata, and verified deliverables."
 ---
 
-# Survey Dataset Package Cleanup
+# Prepare Survey Dataset Package
 
 Use this skill when given a pile of raw survey materials — platform exports, datamaps, original or draft questionnaires, old codebooks, partial datasets — and asked to produce a professional, research-ready dataset package. Also use it to audit or rebuild an existing package.
 
